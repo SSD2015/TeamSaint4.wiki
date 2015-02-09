@@ -30,7 +30,11 @@
 * The user can rate each project on different categories.
 
 * The user can vote, but only after they have rated all the projects. 
+##MOCK UP
 
+<img src="" height=400 width=300 margin-left=40%></img>
+<img src="" height=400 width=300 margin-left=40%></img>
+<img src="" height=400 width=300 margin-left=40%></img>
 
 
 #WHY IS IT USEFUL? (compare with google form)
