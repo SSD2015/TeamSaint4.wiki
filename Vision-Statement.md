@@ -32,10 +32,17 @@
 * The user can vote, but only after they have rated all the projects. 
 ##MOCK UP
 
-<img src="" height=400 width=300 margin-left=40%></img>
-<img src="" height=400 width=300 margin-left=40%></img>
-<img src="" height=400 width=300 margin-left=40%></img>
+<img src="https://lh4.googleusercontent.com/zSqejGqjLdmy0A84eONjzucNa4rJGEHlLJmI9ktyAHNcpdvMsHMK0wv1TmRtZt7u-xCSdQ=w1821-h830"  margin-left=40%></img>
 
+<img src="https://lh6.googleusercontent.com/CgyDHzSHwxL4aIwDrNHAqmoweuY0BCwQaPjTY_j9Xclhh45OvQvUGd63dBnQ3kU1VxtW1A=w1821-h830"  margin-left=40%></img>
+
+<img src="https://lh3.googleusercontent.com/S9Ptj2w081J0iLC3ZJZM5FJuf7yELB4J5XAKGWSgx1if4z7ker_uxbYyj_-Wbc4cSZ_7gA=w1821-h830"  margin-left=40%></img>
+
+<img src="https://lh5.googleusercontent.com/CTCBmr5uLnyAvcOAT8smLmHQPphqNsnnvYsiNHO930IVSs3Mwa98P-AtYlIh_fio-k8mxw=w1821-h830" margin-left=40%></img>
+
+<img src="https://lh3.googleusercontent.com/vFASIbvRDYikiByOrgiGkctUvKVOfSD2WQlE-3AiOH8kRo8aYkRmqYnIoKJcnpV0LafO1Q=w1821-h830"  margin-left=40%></img>
+
+<img src="https://lh4.googleusercontent.com/6_zM2oPI4EZFc9T38rI6QP435tF06rFvfzUJf1SHL65j0o0QG3I_2MAEDseMrHrSYS51cw=w1821-h830"  margin-left=40%></img>
 
 #WHY IS IT USEFUL? (compare with google form)
 
