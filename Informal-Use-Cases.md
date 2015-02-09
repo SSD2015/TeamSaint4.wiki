@@ -5,10 +5,10 @@
     Login with student ID
 	
     Organizer
-    blahblahblahblahblah
+ 
 
     Teacher
-    blahblahblahblahblah
+   
 
 ### Use Case 2: Unlock the group
     Main Actor: Voter
