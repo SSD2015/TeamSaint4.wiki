@@ -32,18 +32,17 @@
 * The user can vote, but only after they have rated all the projects. 
 ##MOCK UP
 
-<img src="https://lh4.googleusercontent.com/zSqejGqjLdmy0A84eONjzucNa4rJGEHlLJmI9ktyAHNcpdvMsHMK0wv1TmRtZt7u-xCSdQ=w1821-h830"  margin-left=40%></img>
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/10984717_808223912582052_602660904_n.jpg?oh=d1087788bbd68765336d03ae2a17bf6a&oe=54DC8E7B&__gda__=1423683814_88c9f4f34b28b1c394e54b0c8836771e)
 
-<img src="https://lh6.googleusercontent.com/CgyDHzSHwxL4aIwDrNHAqmoweuY0BCwQaPjTY_j9Xclhh45OvQvUGd63dBnQ3kU1VxtW1A=w1821-h830"  margin-left=40%></img>
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/1899140_808223929248717_375534583_n.jpg?oh=c105b5e65d737fc1ec7b537c80e892a6&oe=54DB94BD&__gda__=1423656480_41dd7270a27eaab250727560641d43b9)
 
-<img src="https://lh3.googleusercontent.com/S9Ptj2w081J0iLC3ZJZM5FJuf7yELB4J5XAKGWSgx1if4z7ker_uxbYyj_-Wbc4cSZ_7gA=w1821-h830"  margin-left=40%></img>
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/10965704_808223925915384_261662104_n.jpg?oh=057f55e29a2cab36df9cb3c4011981cb&oe=54DC6F7A&__gda__=1423672359_d4fa42350e10ffdb3627c518481fd3bf)
 
-<img src="https://lh5.googleusercontent.com/CTCBmr5uLnyAvcOAT8smLmHQPphqNsnnvYsiNHO930IVSs3Mwa98P-AtYlIh_fio-k8mxw=w1821-h830" margin-left=40%></img>
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpa1/v/t34.0-12/10965681_808223922582051_728244061_n.jpg?oh=f2d47af46d3dd5ce708bdb2e8fc58e1a&oe=54DB77C5&__gda__=1423672602_15e14fd19d75b98073c9bae3ace40b3e)
 
-<img src="https://lh3.googleusercontent.com/vFASIbvRDYikiByOrgiGkctUvKVOfSD2WQlE-3AiOH8kRo8aYkRmqYnIoKJcnpV0LafO1Q=w1821-h830"  margin-left=40%></img>
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/10961934_808223915915385_182582345_n.jpg?oh=9348a9583b583a4923d1ab5126ac1571&oe=54DB53A3&__gda__=1423665150_747c56418e9cdfbbdf55b9caba80e3f8)
 
-<img src="https://lh4.googleusercontent.com/6_zM2oPI4EZFc9T38rI6QP435tF06rFvfzUJf1SHL65j0o0QG3I_2MAEDseMrHrSYS51cw=w1821-h830"  margin-left=40%></img>
-
+![](https://fbcdn-sphotos-h-a.akamaihd.net/hphotos-ak-xpf1/v/t34.0-12/10965930_808223919248718_502128477_n.jpg?oh=d8cbf84fd0c0bf93360ca9c479fd5c25&oe=54DC6A7C&__gda__=1423658273_38c972df38fd84e31463a8c509cc8285)
 #WHY IS IT USEFUL? (compare with Google Form)
 
 * The user can vote from their smartphone so they do not have to queue up to vote.
@@ -53,5 +52,3 @@
 * Voting through this application is accurate and secure, because one user will only be able to vote on one project per category. Votes and ratings can also be fixed.
 
 * The user can comment and look at the comments of all the projects right away.
-
-
