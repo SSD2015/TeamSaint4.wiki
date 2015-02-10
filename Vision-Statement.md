@@ -1,12 +1,12 @@
 #Who?
 * Instructor
 * Organizer
-* Students
+* Student
 * Visitor
 
 #What is need?
 
-* Normally when people vote in the eXeed camp, they are asked to write their decisions down on a piece of paper or vote through questionnaire.
+* Normally when people vote in the eXceed camp, they are asked to write their decisions down on a piece of paper or vote through a questionnaire.
 
 * This method wastes time and increases the chances of making mistakes.
 
@@ -44,13 +44,13 @@
 
 <img src="https://lh4.googleusercontent.com/6_zM2oPI4EZFc9T38rI6QP435tF06rFvfzUJf1SHL65j0o0QG3I_2MAEDseMrHrSYS51cw=w1821-h830"  margin-left=40%></img>
 
-#WHY IS IT USEFUL? (compare with google form)
+#WHY IS IT USEFUL? (compare with Google Form)
 
-* The user can vote from their smartphone so they do not have to queu to vote.
+* The user can vote from their smartphone so they do not have to queue up to vote.
 
 * The user is able to look at the ratings and rankings in real-time.
 
-* Voting through this application is accurate and secure, because 1 user will only be able to vote 1 project.
+* Voting through this application is accurate and secure, because one user will only be able to vote one project. Votes and ratings can also be fixed.
 
 * The user can comment and look at the comments of all the projects right away.
 
