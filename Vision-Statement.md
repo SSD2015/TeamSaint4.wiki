@@ -50,7 +50,7 @@
 
 * The user is able to look at the ratings and rankings in real-time.
 
-* Voting through this application is accurate and secure, because one user will only be able to vote one project. Votes and ratings can also be fixed.
+* Voting through this application is accurate and secure, because one user will only be able to vote on one project per category. Votes and ratings can also be fixed.
 
 * The user can comment and look at the comments of all the projects right away.
 
