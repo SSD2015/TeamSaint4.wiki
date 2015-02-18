@@ -31,8 +31,8 @@ Administrator will need to have a browser-enable device to create, change, or or
 
 ###Key Stakeholder or User Needs
 
-The problem with the current process of voting is everybody goes to one place to vote. This creates the bottleneck effect, where there is a huge mass lining up but only a handful getting through. The solution for this is to have a voting station for everyone—a simple web-browser for voting!
-The voters want a fast and convenient way to vote without having to wait—creating a web application enables the users to vote at ease without the bottleneck effect. The administrator wants a fast and safe application for the users to vote. The application should also able to quickly and easily post, change, categorize the content. The solution for this is to make the application highly configurable for the administrator.
+The problem with the current process of voting is everybody goes to one place to vote. This creates the bottleneck effect, where there is a huge mass lining up but only a handful getting through. The solution for this is to have a voting station for everyone a simple web-browser for voting!
+The voters want a fast and convenient way to vote without having to wait creating a web application enables the users to vote at ease without the bottleneck effect. The administrator wants a fast and safe application for the users to vote. The application should also able to quickly and easily post, change, categorize the content. The solution for this is to make the application highly configurable for the administrator.
 The customer wants a convenient multi-compatible application that the users can access anywhere to vote. The best way is to make a web-based application so it would work across different platform.
 
 #Product Overview
