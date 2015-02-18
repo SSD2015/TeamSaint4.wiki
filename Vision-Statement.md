@@ -53,15 +53,29 @@ The customer wants a convenient multi-compatible application that the users can 
 #Other Product Requirements
 
 ###Applicable Standards
+
+The system must comply with existing web standards (HTML, Java, TCP/IP, etc.).
+
 ###System Requirements
+
+None specified.
+
 ###Performance Requirements
+
+The system must be able to handle 100+ at the same time.
+
 ###Environmental Requirements
+
+None specified.
 
 #Documentation Requirements
 
 The eXceed vote should be straightforward and easy to understand without any manual.
+
 ###Online help
+
 Context-specific and general help will be available for all functions within the system.
+
 ###Installation Guides, Configuration, Read Me File
 
 There is not installation required because eXceed vote is a web-based application.
