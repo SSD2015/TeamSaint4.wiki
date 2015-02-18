@@ -16,15 +16,15 @@ and faster through a simple web browser.
 
 <table>
   <tr>
-   **<td>The problem of</td>**
+   <th>The problem of</th>
     <td>Provide a convenient way for the eXceed camp organizers, students, and visitors to vote and rate the projects</td>
   </tr>
   <tr>
-    <td>**affects**</td>
+    <th>affects</th>
     <td>The organizers, students, and visitors that attend the eXceed camp</td>
   </tr>
   <tr>
-    <td>**the impact of which is**</td>
+    <th>the impact of which is</th>
     <td>They are unable to conveniently vote when they are looking at the booths without going to a specific computer that staff have arranged to vote.</td>
   </tr>
 </table>
