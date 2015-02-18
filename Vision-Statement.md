@@ -27,6 +27,10 @@ and faster through a simple web browser.
     <th>the impact of which is</th>
     <td>They are unable to conveniently vote when they are looking at the booths without going to a specific computer that staff have arranged to vote.</td>
   </tr>
+   <tr>
+    <th>a successful solution would be</th>
+    <td>The voters will be able to vote from their internet devices and rate from anywhere.</td>
+  </tr>
 </table>
 
 ###Product Position Statement
