@@ -83,8 +83,8 @@ Vote and rate the projects during the camp</td>
     <tr>
     <td>Administrator</td>
     <td>eXceed camp maintenance and content creators</td>
-     <td>List and organize the content in the application
-Ensures the system functions during the camp
+     <td>List and organize the content in the application<br>
+Ensures the system functions during the camp<br>
 Able to change the content in the application</td>
   </tr>
   <tr>
