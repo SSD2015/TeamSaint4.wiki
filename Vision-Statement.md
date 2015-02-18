@@ -67,6 +67,26 @@ and faster through a simple web browser.
 
 ###Stakeholder Summary
 
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Responsibilities</th>
+  </tr>
+  <tr>
+    <td>Voter</td>
+    <td>End-users of the eXceed camp application</td>
+    <td>Create account
+Select categories to rate and vote
+Vote and rate the projects during the camp</td>
+  </tr>
+  <tr>
+    <td>Customer</td>
+    <td>Give the concepts, requirement, and needs regarding the eXceed camp</td>
+     <td>Lay out the requirements for the application</td>
+  </tr>
+</table>
+
 ###User Summary
 
 ###User Environment
