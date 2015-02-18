@@ -76,8 +76,8 @@ and faster through a simple web browser.
   <tr>
     <td>Voter</td>
     <td>End-users of the eXceed camp application</td>
-    <td>Create account
-Select categories to rate and vote
+    <td>Create account<br>
+Select categories to rate and vote<br>
 Vote and rate the projects during the camp</td>
   </tr>
     <tr>
