@@ -16,7 +16,7 @@ In the main page, the user could look at different teams. By clicking on a link 
 ### UC4: Rate projects
 Main Actor: Voter
 
-Once the voter has access a team's main page, there will be a list of different criteria to rate on. The user will be able to rate on each category through a visual indicator. The page will also show other users' ratings. 
+Once the voter has access a team's main page, there will be a list of different criteria. The user will be able to rate on each category through a visual indicator. The page will also show other users' ratings. 
 
 ### UC5: Make a comment
 Main Actor: Voter
