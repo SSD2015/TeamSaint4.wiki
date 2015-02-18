@@ -80,6 +80,13 @@ and faster through a simple web browser.
 Select categories to rate and vote
 Vote and rate the projects during the camp</td>
   </tr>
+    <tr>
+    <td>Administrator</td>
+    <td>eXceed camp maintenance and content creators</td>
+     <td>List and organize the content in the application
+Ensures the system functions during the camp
+Able to change the content in the application</td>
+  </tr>
   <tr>
     <td>Customer</td>
     <td>Give the concepts, requirement, and needs regarding the eXceed camp</td>
