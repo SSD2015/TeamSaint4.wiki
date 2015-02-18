@@ -35,6 +35,33 @@ and faster through a simple web browser.
 
 ###Product Position Statement
 
+<table>
+  <tr>
+    <th>For</th>
+    <td>The organizers, students, and the visitors that attend the eXceed camp.</td>
+  </tr>
+  <tr>
+    <th>Who</th>
+    <td>Want to vote the eXceed projects</td>
+  </tr>
+  <tr>
+    <th>eXceed camp</th>
+    <td>is website application</td>
+  </tr>
+   <tr>
+    <th>That</th>
+    <td>Enable voters to vote from anywhere from their own internet devices.</td>
+  </tr>
+    <tr>
+    <th>Unlike</th>
+    <td>The current process of voting is through a computer arranged by the staff in which the voters wait for their turn to vote..</td>
+  </tr>
+    <tr>
+    <th>Our product</th>
+    <td>Enable voters to vote from anywhere from their own internet devices without having to go to a specific computer and wait for their turn.</td>
+  </tr>
+</table>
+
 
 #Stakeholder and User Descriptions
 
