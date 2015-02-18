@@ -60,11 +60,8 @@ The customer wants a convenient multi-compatible application that the users can 
 #Documentation Requirements
 
 The eXceed vote should be straightforward and easy to understand without any manual.
-
 ###Online help
-
 Context-specific and general help will be available for all functions within the system.
-
 ###Installation Guides, Configuration, Read Me File
 
 There is not installation required because eXceed vote is a web-based application.
