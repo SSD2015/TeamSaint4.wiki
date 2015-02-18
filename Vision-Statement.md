@@ -16,7 +16,7 @@ and faster through a simple web browser.
 
 <table>
   <tr>
-    <td>**The problem of**</td>
+   **<td>The problem of</td>**
     <td>Provide a convenient way for the eXceed camp organizers, students, and visitors to vote and rate the projects</td>
   </tr>
   <tr>
