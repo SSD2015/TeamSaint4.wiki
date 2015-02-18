@@ -96,6 +96,24 @@ Able to change the content in the application</td>
 
 ###User Summary
 
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Stakeholder</th>
+  </tr>
+  <tr>
+    <td>Voter/User</td>
+    <td>Create an account and login to rate and vote for the projects.</td>
+    <td>Self-represented</td>
+  </tr>
+   <tr>
+    <td>Administrator</td>
+    <td>Place content on the web and create categories for each project for the user to rate and vote</td>
+    <td>Self-represented</td>
+  </tr>
+</table>
+
 ###User Environment
 
 Individuals will need to have a browser-enabled device and local internet access for viewing content of the web. At any time, they will be able to vote and rate the projects as well as view the rankings.
