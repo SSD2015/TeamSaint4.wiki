@@ -42,13 +42,24 @@ The customer wants a convenient multi-compatible application that the users can 
 #Product Overview
 
 ###Product Perspective
+
+eXceed vote is a self-contained web-application.
+
 ###Assumptions and Dependencies
+
+Existing content is assumed to be available for viewing on the web site. Integration of current content with the new web site is required in order for collegiate sports information to be made available in a timely manner.
+
 ###Cost and Pricing
 
+Free
 
 #Product Features
 
+These will be provided during the Elaboration phase of the project.
+
 #Constraints
+
+The system must be available by before summer.
 
 #Other Product Requirements
 
