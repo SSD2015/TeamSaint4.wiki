@@ -7,9 +7,9 @@ exist. The details of how the eXceed vote application fulfils these needs are de
 
 supplementary specifications.
 
-##Background
+###Background
 
-Kasetsart University holds the eXceep camp every year for students from the Computer Engineering and Software &
+Kasetsart University holds the eXceep camp every year for students from the Computer Engineering and Software & 
 
 Knowledge Engineering faculties. At the end of each camp, a small project contest is held where the winner is 
 
@@ -19,9 +19,9 @@ and faster through a simple web browser.
 
 #Positioning
 
-##Problem Statement
+###Problem Statement
 
-##Product Position Statement
+###Product Position Statement
 
 
 #Stakeholder and User Descriptions
