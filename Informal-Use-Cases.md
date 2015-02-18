@@ -24,6 +24,6 @@ Main Actor: Voter
 Assuming the voter is in a team's main page, there will be a comment section. The user will be able to comment as well as look at other users previous comments. 
 
 ### UC6: Make a vote
-Main Actor: Organizer
+Main Actor: Voter
 
 In the main page there will be a link to a voting page. This page will only unlock once the user **rates every categories of every teams**. Once the user enters, there will be a list of categories, the same categories as the rating page. The user could only vote one team per category. 
