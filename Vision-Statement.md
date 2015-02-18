@@ -16,16 +16,16 @@ and faster through a simple web browser.
 
 <table>
   <tr>
-    <th>Month</th>
-    <th>Savings</th>
+    <td>The problem of</td>
+    <td>Provide a convenient way for the eXceed camp organizers, students, and visitors to vote and rate the projects</td>
   </tr>
   <tr>
-    <td>January</td>
-    <td>$100</td>
+    <td>affects</td>
+    <td>The organizers, students, and visitors that attend the eXceed camp</td>
   </tr>
   <tr>
-    <td>February</td>
-    <td>$80</td>
+    <td>the impact of which is</td>
+    <td>They are unable to conveniently vote when they are looking at the booths without going to a specific computer that staff have arranged to vote.</td>
   </tr>
 </table>
 
