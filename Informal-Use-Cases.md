@@ -1,47 +1,29 @@
-###UC1: Login
+###UC1: Identify user
 Main Actor: Voter
  
-The voter login to application by using username and password for authentication.
-   
+The voter has to identify themselves in order to access the application. 
 
-### UC2: Unlock the group
+### UC2: Check ranks
 Main Actor: Voter
 
-A list of groups will be presented once you login.
+Once the voter has been identified, they will be navigated to the main page. The first link the user sees will link them to a graph. The page shows the rankings of each team and rankings of every categories.
 
-The groups will appear grey in the beginning and cannot be clicked.
-
-The voter has to fill in the password to unlock each group.
-
-The voter can let the owner group fill in the code.
-
-### UC3: Rate
+### UC3: Look at projects
 Main Actor: Voter
 
-When group is unlock, the voter can rate on the different categories.
+In the main page, the user could look at different teams. By clicking on a link or visual indicator, the user will go to the team's main page. A team's main page will give further detail about the team. 
 
-The rating will be 1 - 5 stars.
-
-The average rating can be seen.
-
-The voter has to rate on all the categories of every group inorder to continue with the voting. 
-
-### UC4: Vote
+### UC4: Rate projects
 Main Actor: Voter
 
-When the group voting is unlocked, the voter can vote on the categories.
+Once the voter has access a team's main page, there will be a list of different criteria to rate on. The user will be able to rate on each category through a visual indicator. The page will also show other users' ratings. 
 
-### UC5: Comment
+### UC5: Make a comment
 Main Actor: Voter
 
-When the group voting is unlocked, the voter can comment to feedback for project.
+Assuming the voter is in a team's main page, there will be a comment section. The user will be able to comment as well as look at other users previous comments. 
 
-### UC6: Code for unlock
+### UC6: Make a vote
 Main Actor: Organizer
 
-The organizer of each group give voter a code for unlock the project.  
-
-### UC7: Rank
-Main Actor: All user
-
-All user can check the rank of each project every time.
+In the main page there will be a link to a voting page. This page will only unlock once the user rates** every categories of every teams**. Once the user enters, there will be a list of categories, the same categories as the rating page. The user could only vote one team per category. 
