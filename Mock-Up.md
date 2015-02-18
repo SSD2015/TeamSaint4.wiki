@@ -1,3 +1,3 @@
 See full image, http://goo.gl/BcGveq
 
-![](https://drive.google.com/file/d/0B4AvdY6nKUTyLU53bnB6NWI0TzA/view?usp=sharing)
+![](https://lh6.googleusercontent.com/xSojIAH6qUQoR8HIGIRyhYNXBGSNPTUeQF4MOYy-s-qN0Z29wyhRfBRl5FSL-Wm6o3FHj2dVyHM=w1081-h3176)
