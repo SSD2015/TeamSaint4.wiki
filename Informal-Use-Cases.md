@@ -1,20 +1,34 @@
-
-##1. Brief Description
-The use case explains how a voter and eXceed vote admin use the eXceed Vote application.
-
 ### UC1: Vote a project
 Main Actor: Voter  
-Preconditions: * The eXceed Vote admin gives the voter an account 
+Description: Making a vote for a project 
+Preconditions:  
 * The voter is authenticated
-* 
 Postconditions: 
-Normal Flow:
+* The vote is recorded
+Normal Flow:  
+1. The voter selects a project.
+2. The voter sees information about the project.
+3. The voter votes according to the categories.
+4. The system records the vote and indicate success.
 Alternative Flow:
+*If the username or password is wrong
+1. The system denies access and warns the voter
 
-
-### UC2: Look at projects
+### UC2: Rate a project
 Main Actor: Voter  
-In the main page, the voter could look at different projects. The voter selects a project and access the page. 
+Description: Rating a project 
+Preconditions:  
+* The voter is authenticated
+Postconditions: 
+* The rating is recorded
+Normal Flow:  
+1. The voter selects a project.
+2. The voter sees information about the project.
+3. The voter rates according to the criteria.
+4. The system records the rate and indicate success.
+Alternative Flow:
+*If the username or password is wrong
+1. The system denies access and warns the voter
 
 ### UC3: Rate projects
 Main Actor: Voter
@@ -29,4 +43,3 @@ In the same page as the rating, there will also be a section for voting. The vot
 Main Actor: eXceed Vote admin
  
 The admin goes to the team creation page and fill in the necessary information. 
-
