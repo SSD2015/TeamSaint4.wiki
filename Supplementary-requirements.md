@@ -4,14 +4,11 @@
 The application denies access to every page unless the voter is authenticated. 
 The result page is only available for eXceed Vote admins. 
 
-##Code generate for unlocking 
-To use the computer to come up with distinguish codes for each project
-
 ##Easy to config 
-The application is easy to set and changeาย
+The application is easy to set and configure since there is a dedicated administrator page.
  
 ##Support
-Bugs can be reported to any of the following staff. The staff are available from 12p.m. to 12a.m. GMT+8
+Bugs can be reported to any of the following staff. The staff are available from 12p.m. to 12a.m. GMT+8 
 https://www.facebook.com/spa.chatmethakul 
 https://www.facebook.com/Gin.Jeang 
 https://www.facebook.com/runyasak.awesome 
