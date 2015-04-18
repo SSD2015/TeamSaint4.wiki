@@ -69,8 +69,10 @@ The voter goes to the project page they want to edit the voting. The voter selec
 
 ### UC5: Create project
 Main Actor: eXceed Vote admin 
-Precondition: Is an admin and is able to access the admin page
-The admin goes to the team creation page and fill in the necessary information. The admin clicks submit and the system records the information. The system generate a link to the project page in the main page.
+ 
+Precondition: Is an admin and is able to access the admin page 
+
+The admin goes to the add project page and fill in the necessary information. The admin clicks submit and the system records the information. The system generate a link to the project page in the main page.
 
 ### UC6: Create criteria or category
 Main Actor: eXceed Vote admin 
@@ -91,4 +93,20 @@ Main Actor: eXceed Vote admin
  
 Precondition: Is an admin and is able to access the admin page
 
-The admin goes to the account page. Admin input a username and a password. The admin clicks submit and the system create a new account.
+The admin goes to the account page. Admin input a username and a password. The admin clicks submit and the system create a new account. 
+
+### UC9: Viewing log
+Main Actor: eXceed Vote admin 
+Precondition:  
+* There has been at least one voter than has authenticated, voted, and rated.  
+* Is an admin is able to access the admin page  
+
+The system keeps record of logins, votes, and rates. The admin can select and view a log at any time. 
+
+### UC10: Edit a project 
+
+Main Actor: Voter 
+ 
+Precondition: The admin has created a project 
+
+The voter selects the project they want to edit. The voter goes to the project page and press the edit button. The voter configure the information of the project. Voter saves the change and system updates the project.
